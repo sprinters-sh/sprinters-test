@@ -17,7 +17,7 @@ Success! This job is running on a fresh EC2 instance in your AWS account using S
 
 MIT License
 
-Copyright (c) 2025 InfrastructureX GmbH
+Copyright (c) 2026 InfrastructureX GmbH
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
